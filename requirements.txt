@@ -1,0 +1,120 @@
+scikit-learn==1.4.2
+lightgbm==4.6.0
+xgboost==3.0.2
+
+pandas==2.1.4
+numpy==1.26.4
+joblib==1.4.2
+
+streamlit>=1.30.0
+
+fastapi==0.139.0
+uvicorn==0.27.1
+pydantic==2.6.
+
+# python -m venv Churn_Recommendation_Customers
+
+# Churn_Recommendation_Customers\Scripts\activate
+
+# pip install -r requirements.txt
+
+# uvicorn main:app --reload
+
+# examples
+# {
+#   "CreditScore": 580,
+#   "Age": 52,
+#   "Tenure": 1,
+#   "Balance": 150000.5,
+#   "NumOfProducts": 1,
+#   "HasCrCard": 0,
+#   "IsActiveMember": 0,
+#   "EstimatedSalary": 120000.0,
+#   "Male": 0,
+#   "antiguedad": 12,
+#   "renta": 95000.0,
+#   "has_ind_cco_fin_ult1": 1,
+#   "has_ind_cno_fin_ult1": 0,
+#   "has_ind_ctju_fin_ult1": 0,
+#   "has_ind_ctma_fin_ult1": 0,
+#   "has_ind_ctop_fin_ult1": 0,
+#   "has_ind_ctpp_fin_ult1": 0,
+#   "has_ind_dela_fin_ult1": 0,
+#   "has_ind_ecue_fin_ult1": 0,
+#   "has_ind_fond_fin_ult1": 0,
+#   "has_ind_reca_fin_ult1": 0,
+#   "has_ind_tjcr_fin_ult1": 0,
+#   "has_ind_nomina_ult1": 0,
+#   "has_ind_nom_pens_ult1": 0,
+#   "has_ind_recibo_ult1": 0
+# }
+# {
+#   "churn_probability": 0.9409,
+#   "status": "High Risk",
+#   "recommendations": [
+#     "Pensions Plan",
+#     "Direct Debit (Bills)",
+#     "Particular Account",
+#     "Payroll Account",
+#     "Credit Card",
+#     "Stored Benefit Account",
+#     "Payroll Service"
+#   ],
+#   "action": "Trigger Retention Offer",
+#   "notification_message": "Dear Customer,\n\nWe noticed that you may benefit from our Pensions Plan. This service helps you secure your retirement while enjoying exclusive banking benefits and long-term stability.\n\nDiscover this and 6 other personalized services in your dashboard."
+# }
+# {
+#   "CreditScore": 450,
+#   "Age": 55,
+#   "Tenure": 1,
+#   "Balance": 210000.0,
+#   "NumOfProducts": 1,
+#   "HasCrCard": 0,
+#   "IsActiveMember": 1,
+#   "EstimatedSalary": 180000.0,
+#   "Male": 0,
+#   "antiguedad": 12,
+#   "renta": 160000.0,
+#   "has_ind_cco_fin_ult1": 1,
+#   "has_ind_cno_fin_ult1": 0,
+#   "has_ind_ctju_fin_ult1": 0,
+#   "has_ind_ctma_fin_ult1": 0,
+#   "has_ind_ctop_fin_ult1": 0,
+#   "has_ind_ctpp_fin_ult1": 0,
+#   "has_ind_dela_fin_ult1": 0,
+#   "has_ind_ecue_fin_ult1": 0,
+#   "has_ind_fond_fin_ult1": 0,
+#   "has_ind_reca_fin_ult1": 0,
+#   "has_ind_tjcr_fin_ult1": 0,
+#   "has_ind_nomina_ult1": 0,
+#   "has_ind_nom_pens_ult1": 0,
+#   "has_ind_recibo_ult1": 0
+# }
+
+# {
+#   "CreditScore": 750,
+#   "Age": 40,
+#   "Tenure": 9,
+#   "Balance": 45000.0,
+#   "NumOfProducts": 2,
+#   "HasCrCard": 1,
+#   "IsActiveMember": 1,
+#   "EstimatedSalary": 85000.0,
+#   "Male": 1,
+#   "antiguedad": 108,
+#   "renta": 95000.0,
+#   "has_ind_cco_fin_ult1": 1,
+#   "has_ind_cno_fin_ult1": 1,
+#   "has_ind_ctju_fin_ult1": 0,
+#   "has_ind_ctma_fin_ult1": 0,
+#   "has_ind_ctop_fin_ult1": 0,
+#   "has_ind_ctpp_fin_ult1": 0,
+#   "has_ind_dela_fin_ult1": 0,
+#   "has_ind_ecue_fin_ult1": 0,
+#   "has_ind_fond_fin_ult1": 0,
+#   "has_ind_reca_fin_ult1": 0,
+#   "has_ind_tjcr_fin_ult1": 1,
+#   "has_ind_nomina_ult1": 1,
+#   "has_ind_nom_pens_ult1": 1,
+#   "has_ind_recibo_ult1": 1
+# }
